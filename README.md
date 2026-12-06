@@ -4,13 +4,7 @@
 
 ## 🚀 Getting Started
 
-To get started with this project, follow the steps below:
-
-1. Clone the repository: `git clone https://github.com/willi84/XXX-XXX.git`
-2. Change into the project directory: `cd XXX-XXX`
-3. Install dependencies: `npm install`
-4. Start the development server: `npm run dev`
-5. Open your browser and navigate to `http://localhost:8080` to view the project.
+See here for the getting started guide: [Getting Started](./docs/getting_started.md)
 
 ### Structure
 
